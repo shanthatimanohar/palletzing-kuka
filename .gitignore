@@ -1,0 +1,21 @@
+# KUKA specific files that should not be shared
+# Backup files
+*.bak
+*.old
+
+# Log files
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled/Generated files
+*.err
+*.out
